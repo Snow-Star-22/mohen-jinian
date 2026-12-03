@@ -1,0 +1,209 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif-poem: "Noto Serif SC Variable", "Noto Serif SC", "Noto Serif CJK SC", "Songti SC", "STSong", "Source Han Serif SC", serif;
+  --font-kai-note: "LXGW WenKai Screen", "LXGW WenKai", "Kaiti SC", "STKaiti", "KaiTi", serif;
+
+  --color-ink-primary: #1F1E1C;
+  --color-ink-secondary: #57534E;
+  --color-ink-muted: #8A847A;
+  --color-cinnabar: #A83A2F;
+  --color-xuan-warm: #F5F0E6;
+  --color-xuan-celadon: #E8ECE8;
+  --color-xuan-ochre: #EFE8DC;
+  --color-xuan-dusk: #E2E4E6;
+  --color-xuan-snow: #ECEEEB;
+}
+
+:root {
+  --bg-paper: oklch(0.9563 0.0143 84.58);
+  --ink-primary: #1F1E1C;
+  --ink-secondary: #57534E;
+  --ink-muted: #8A847A;
+  --cinnabar: #A83A2F;
+  --hairline: rgba(31, 30, 28, 0.13);
+  --hairline-strong: rgba(31, 30, 28, 0.24);
+  --xuan-surface: rgba(247, 243, 235, 0.86);
+  --xuan-surface-strong: rgba(247, 243, 235, 0.94);
+}
+
+html {
+  font-family: var(--font-serif-poem);
+  color: var(--ink-primary);
+  background-color: #F5F0E6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background-color: transparent;
+  color: var(--ink-primary);
+  overflow-x: clip;
+}
+
+.font-serif-poem {
+  font-family: var(--font-serif-poem);
+}
+
+.font-kai-note {
+  font-family: var(--font-kai-note);
+}
+
+/* Paper canvas root */
+.paper-canvas {
+  background-color: var(--bg-paper);
+  transition: background-color 650ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.paper-canvas[data-instant-mood="true"] {
+  transition: none;
+}
+
+/* Subtle horizontal scrollbar hidden for handscroll */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Restrained scrollbar for drawers & long poems */
+.quiet-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(138, 132, 122, 0.35) transparent;
+}
+.quiet-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.quiet-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.quiet-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(138, 132, 122, 0.35);
+  border-radius: 9999px;
+}
+
+/* Vertical text helpers */
+.writing-vertical-rl {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+.tcy {
+  text-combine-upright: all;
+}
+
+/* Classical vertical poem stage */
+.poem-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  font-feature-settings: "vhal" 1, "halt" 1;
+}
+
+/* Inline allusion markers — strictly visible only when annotation drawer is open */
+.poem-term-btn {
+  display: inline;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  line-height: inherit;
+  letter-spacing: inherit;
+  cursor: pointer;
+  transition:
+    color 260ms ease,
+    background-color 260ms ease,
+    border-color 260ms ease,
+    text-decoration-color 260ms ease;
+}
+
+.poem-term-btn:focus-visible {
+  outline: 1.5px solid var(--cinnabar);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Vertical mode: delicate cinnabar right-side dot track */
+.poem-term-vertical {
+  border-right: 1.5px dotted rgba(168, 58, 47, 0.58);
+  padding-right: 0.14em;
+}
+
+.poem-term-vertical[data-surface-tone="dark"] {
+  border-right-color: rgba(224, 118, 102, 0.72);
+}
+
+.poem-term-vertical[data-highlighted="true"] {
+  border-right: 2px solid var(--cinnabar);
+  background-color: rgba(168, 58, 47, 0.12);
+  border-radius: 2px;
+}
+
+.poem-term-vertical[data-surface-tone="dark"][data-highlighted="true"] {
+  border-right-color: #E37868;
+  background-color: rgba(227, 120, 104, 0.2);
+}
+
+/* Horizontal mode: delicate cinnabar bottom dotted line */
+.poem-term-horizontal {
+  border-bottom: 1.5px dotted rgba(168, 58, 47, 0.58);
+  padding-bottom: 0.08em;
+}
+
+.poem-term-horizontal[data-surface-tone="dark"] {
+  border-bottom-color: rgba(224, 118, 102, 0.72);
+}
+
+.poem-term-horizontal[data-highlighted="true"] {
+  border-bottom: 2px solid var(--cinnabar);
+  background-color: rgba(168, 58, 47, 0.12);
+  border-radius: 2px;
+}
+
+.poem-term-horizontal[data-surface-tone="dark"][data-highlighted="true"] {
+  border-bottom-color: #E37868;
+  background-color: rgba(227, 120, 104, 0.2);
+}
+
+/* 28s slow GPU-composited breathing motion for poem backdrop */
+@keyframes backdrop-breathe {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.065);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.backdrop-breathing {
+  animation: backdrop-breathe 28s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Respect reduced motion across CSS animations */
+@media (prefers-reduced-motion: reduce) {
+  .backdrop-breathing {
+    animation: none !important;
+    transform: scale(1) !important;
+  }
+
+  .paper-canvas {
+    transition-duration: 120ms;
+  }
+}
+
+/* Subtle selection styling */
+::selection {
+  background-color: rgba(168, 58, 47, 0.16);
+  color: inherit;
+}

@@ -1,0 +1,272 @@
+[
+  {
+    "key": "li-bai/emei-shan-yue-ge",
+    "sourceType": "artifact",
+    "prefix": "lb01_emei_moon",
+    "crop": [0.01, 0.01, 0.99, 0.99],
+    "surfaceTone": "dark",
+    "mood": "warm-xuan",
+    "credit": "Bespoke Song Ink-Wash — Mount Emei Half Moon"
+  },
+  {
+    "key": "li-bai/jing-ye-si",
+    "sourceType": "artifact",
+    "prefix": "lb02_quiet_night",
+    "crop": [0.07, 0.08, 0.93, 0.91],
+    "surfaceTone": "dark",
+    "mood": "mist-celadon",
+    "credit": "Bespoke Song Ink-Wash — Quiet Night Moonlight"
+  },
+  {
+    "key": "li-bai/huang-he-lou-song-meng-hao-ran",
+    "sourceType": "cma",
+    "cmaId": 132925,
+    "crop": [0.08, 0.14, 0.92, 0.90],
+    "surfaceTone": "light",
+    "mood": "warm-xuan",
+    "credit": "CMA CC0 #132925 Boating in Spring Water (1684)"
+  },
+  {
+    "key": "li-bai/qing-ping-diao-yi",
+    "sourceType": "cma",
+    "cmaId": 143243,
+    "crop": [0.06, 0.08, 0.94, 0.92],
+    "surfaceTone": "light",
+    "mood": "warm-xuan",
+    "credit": "CMA CC0 #143243 Desk Album: Peony (1700s)"
+  },
+  {
+    "key": "li-bai/xing-lu-nan-yi",
+    "sourceType": "cma",
+    "cmaId": 357163,
+    "crop": [0.08, 0.10, 0.92, 0.90],
+    "surfaceTone": "dark",
+    "mood": "ochre-autumn",
+    "credit": "CMA CC0 #357163 Road to Shu (1743)"
+  },
+  {
+    "key": "li-bai/meng-you-tian-mu-yin-liu-bie",
+    "sourceType": "artifact",
+    "prefix": "lb06_tianmu_dream",
+    "crop": [0.05, 0.06, 0.95, 0.94],
+    "surfaceTone": "dark",
+    "mood": "mist-celadon",
+    "credit": "Bespoke Song Ink-Wash — Mount Tianmu Cloud Sea"
+  },
+  {
+    "key": "li-bai/jiang-jin-jiu",
+    "sourceType": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Ma_Yuan_-_Water_Album_-_The_Yellow_River_Breaches_its_Course.jpg",
+    "crop": [0.22, 0.04, 0.98, 0.96],
+    "surfaceTone": "dark",
+    "mood": "ochre-autumn",
+    "credit": "Wikimedia PD — Ma Yuan Water Album: Yellow River Breaches its Course"
+  },
+  {
+    "key": "li-bai/xuan-zhou-xie-tiao-lou",
+    "sourceType": "cma",
+    "cmaId": 129861,
+    "crop": [0.22, 0.16, 0.80, 0.86],
+    "surfaceTone": "light",
+    "mood": "dusk-ink",
+    "credit": "CMA CC0 #129861 Landscape with Flying Geese (mid-1200s)"
+  },
+  {
+    "key": "li-bai/du-zuo-jing-ting-shan",
+    "sourceType": "cma",
+    "cmaId": 132920,
+    "crop": [0.08, 0.24, 0.92, 0.92],
+    "surfaceTone": "light",
+    "mood": "snow-ash",
+    "credit": "CMA CC0 #132920 Landscape after Ni Zan (1684)"
+  },
+  {
+    "key": "li-bai/zao-fa-bai-di-cheng",
+    "sourceType": "cma",
+    "cmaId": 132931,
+    "crop": [0.08, 0.14, 0.92, 0.90],
+    "surfaceTone": "light",
+    "mood": "mist-celadon",
+    "credit": "CMA CC0 #132931 Pleasure in a Mountain Brook (1684)"
+  },
+  {
+    "key": "su-shi/mian-chi-huai-jiu",
+    "sourceType": "cma",
+    "cmaId": 136758,
+    "crop": [0.20, 0.20, 0.80, 0.82],
+    "surfaceTone": "light",
+    "mood": "warm-xuan",
+    "credit": "CMA CC0 #136758 Birds and Ducks on a Snowy Islet (mid-1200s)"
+  },
+  {
+    "key": "su-shi/yin-hu-shang-chu-qing-hou-yu",
+    "sourceType": "cma",
+    "cmaId": 144998,
+    "crop": [0.08, 0.14, 0.92, 0.90],
+    "surfaceTone": "light",
+    "mood": "warm-xuan",
+    "credit": "CMA CC0 #144998 Summer in the Water Country (1670s)"
+  },
+  {
+    "key": "su-shi/jiang-cheng-zi-yi-mao",
+    "sourceType": "cma",
+    "cmaId": 144686,
+    "crop": [0.16, 0.14, 0.86, 0.88],
+    "surfaceTone": "dark",
+    "mood": "dusk-ink",
+    "credit": "CMA CC0 #144686 Returning Birds and Old Cypress (Song)"
+  },
+  {
+    "key": "su-shi/shui-diao-ge-tou-ming-yue",
+    "sourceType": "cma",
+    "cmaId": 132923,
+    "crop": [0.08, 0.14, 0.92, 0.90],
+    "surfaceTone": "dark",
+    "mood": "mist-celadon",
+    "credit": "CMA CC0 #132923 Shibiao Waiting for the Moon (1684)"
+  },
+  {
+    "key": "su-shi/bu-suan-zi-huang-zhou",
+    "sourceType": "cma",
+    "cmaId": 152553,
+    "crop": [0.20, 0.20, 0.80, 0.80],
+    "surfaceTone": "dark",
+    "mood": "dusk-ink",
+    "credit": "CMA CC0 #152553 Birds on an Autumn Inlet (c. 1200)"
+  },
+  {
+    "key": "su-shi/ding-feng-bo",
+    "sourceType": "cma",
+    "cmaId": 153354,
+    "crop": [0.06, 0.18, 0.94, 0.88],
+    "surfaceTone": "light",
+    "mood": "mist-celadon",
+    "credit": "CMA CC0 #153354 Ten Thousand Bamboos in the Mist and Rain (1775)"
+  },
+  {
+    "key": "su-shi/nian-nu-jiao-chi-bi",
+    "sourceType": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Ma_Yuan_-_Water_Album_-_The_Waving_Surface_of_the_Autumn_Flood.jpg",
+    "crop": [0.22, 0.04, 0.98, 0.96],
+    "surfaceTone": "dark",
+    "mood": "ochre-autumn",
+    "credit": "Wikimedia PD — Ma Yuan Water Album: Waving Surface of the Autumn Flood"
+  },
+  {
+    "key": "su-shi/ti-xi-lin-bi",
+    "sourceType": "cma",
+    "cmaId": 142651,
+    "crop": [0.08, 0.14, 0.92, 0.90],
+    "surfaceTone": "light",
+    "mood": "warm-xuan",
+    "credit": "CMA CC0 #142651 Pine-shaded Monastery on a Cloudy Mountain"
+  },
+  {
+    "key": "su-shi/shi-li-zhi",
+    "sourceType": "cma",
+    "cmaId": 143244,
+    "crop": [0.06, 0.08, 0.94, 0.92],
+    "surfaceTone": "light",
+    "mood": "warm-xuan",
+    "credit": "CMA CC0 #143244 Desk Album: Botanical Branch (1700s)"
+  },
+  {
+    "key": "su-shi/liu-yue-er-shi-ri-ye-du-hai",
+    "sourceType": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Ma_Yuan_-_Water_Album_-_Clouds_Rising_from_the_Green_Sea.jpg",
+    "crop": [0.27, 0.04, 0.98, 0.96],
+    "surfaceTone": "dark",
+    "mood": "snow-ash",
+    "credit": "Wikimedia PD — Ma Yuan Water Album: Clouds Rising from the Green Sea"
+  },
+  {
+    "key": "mao-zedong/qin-yuan-chun-chang-sha",
+    "sourceType": "cma",
+    "cmaId": 132928,
+    "crop": [0.08, 0.24, 0.92, 0.90],
+    "surfaceTone": "light",
+    "mood": "ochre-autumn",
+    "credit": "CMA CC0 #132928 Traveling in Autumn Mountains (1684)"
+  },
+  {
+    "key": "mao-zedong/xi-jiang-yue-jing-gang-shan",
+    "sourceType": "cma",
+    "cmaId": 160731,
+    "crop": [0.08, 0.14, 0.92, 0.90],
+    "surfaceTone": "dark",
+    "mood": "mist-celadon",
+    "credit": "CMA CC0 #160731 Mt. Changchao (c. 1588)"
+  },
+  {
+    "key": "mao-zedong/yi-qin-e-lou-shan-guan",
+    "sourceType": "cma",
+    "cmaId": 139831,
+    "crop": [0.18, 0.14, 0.82, 0.88],
+    "surfaceTone": "dark",
+    "mood": "dusk-ink",
+    "credit": "CMA CC0 #139831 Travelers in Autumn Mountains"
+  },
+  {
+    "key": "mao-zedong/qi-lv-chang-zheng",
+    "sourceType": "cma",
+    "cmaId": 173574,
+    "crop": [0.14, 0.14, 0.86, 0.88],
+    "surfaceTone": "light",
+    "mood": "ochre-autumn",
+    "credit": "CMA CC0 #173574 Winter Scene (Song 960-1279)"
+  },
+  {
+    "key": "mao-zedong/qin-yuan-chun-xue",
+    "sourceType": "cma",
+    "cmaId": 132922,
+    "crop": [0.08, 0.14, 0.92, 0.90],
+    "surfaceTone": "light",
+    "mood": "snow-ash",
+    "credit": "CMA CC0 #132922 Snowy Landscape (1684)"
+  },
+  {
+    "key": "mao-zedong/zhan-ling-nan-jing",
+    "sourceType": "cma",
+    "cmaId": 140452,
+    "crop": [0.08, 0.14, 0.92, 0.90],
+    "surfaceTone": "dark",
+    "mood": "ochre-autumn",
+    "credit": "CMA CC0 #140452 The Thousand Acres of Clouds"
+  },
+  {
+    "key": "mao-zedong/lang-tao-sha-bei-dai-he",
+    "sourceType": "cma",
+    "cmaId": 160729,
+    "crop": [0.08, 0.14, 0.92, 0.90],
+    "surfaceTone": "dark",
+    "mood": "mist-celadon",
+    "credit": "CMA CC0 #160729 Baoyang Lake (c. 1588)"
+  },
+  {
+    "key": "mao-zedong/shui-diao-ge-tou-you-yong",
+    "sourceType": "url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Ma_Yuan_-_Water_Album_-_Ten_Thousand_Riplets_on_the_Yangzi.jpg",
+    "crop": [0.22, 0.04, 0.98, 0.96],
+    "surfaceTone": "light",
+    "mood": "warm-xuan",
+    "credit": "Wikimedia PD — Ma Yuan Water Album: Ten Thousand Riplets on the Yangzi"
+  },
+  {
+    "key": "mao-zedong/he-guo-moruo",
+    "sourceType": "cma",
+    "cmaId": 132930,
+    "crop": [0.08, 0.16, 0.92, 0.90],
+    "surfaceTone": "dark",
+    "mood": "dusk-ink",
+    "credit": "CMA CC0 #132930 Landscape after Mi Fei (1684)"
+  },
+  {
+    "key": "mao-zedong/yong-mei",
+    "sourceType": "cma",
+    "cmaId": 149393,
+    "crop": [0.14, 0.14, 0.86, 0.86],
+    "surfaceTone": "light",
+    "mood": "snow-ash",
+    "credit": "CMA CC0 #149393 Plum Blossoms in Moonlight (Southern Song 1200s)"
+  }
+]
